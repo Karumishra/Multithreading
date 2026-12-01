@@ -1,2 +1,2 @@
 # Multithreading
-Codes for learning multithreading concepts
+Code for learning multithreading concepts
